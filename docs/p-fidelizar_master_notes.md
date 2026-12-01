@@ -30,6 +30,24 @@
 ---
 
 ## 4. 📌 Estado Actual y Tareas Activas
+
+### 🎯 Foco Activo: Manual de Marca Vookly (`FIDELIZAR-34`)
+
+**Última actualización:** 2026-12-01
+
+| Etapa | Estado | Resultado |
+| :--- | :--- | :--- |
+| **1. DECIDIR** | ✅ **CERRADA** | Las 4 preguntas respondidas (grill-me, 2 rondas, 13 decisiones) |
+| **2. EXPRESAR** | 🟡 **MARCO ARMADO** | 5 decisiones con 41 casilleros esperando respuesta |
+| **3. DOCUMENTAR** | ⚪ No iniciada | Depende de la 2 |
+| **4. SISTEMATIZAR** | ⚪ No iniciada | Es `FIDELIZAR-35` (Design.md), no este work item |
+
+**Archivo de trabajo:** `docs/manual_marca_decisiones.md` (línea 228 = Etapa 2)
+
+**→ Ver `[NOTA-027]` para el detalle completo.**
+
+---
+
 > *Nota: Al completar una tarea, el agente que la finalice debe firmar la línea con su marca de tiempo.*
 ### Prioridad Inmediata (Hacia la Reunión del Viernes 23 / Sábado 24 de Octubre):
 - [x] [DOCS] **T10: Buyer Persona - Cafeterías (Córdoba Capital)** (Asignado: Jesús / Agente 2) <!-- [agente-2]: finalizado 2026-10-07. Documentado en docs/BUYER_PERSONA_CAFETERIAS_CBA.md y presentación en docs/presentacion_buyer_persona_cafeterias.html -->
@@ -570,6 +588,40 @@
        - Si enfoca el footer inferior: el botón `[data-tour="claim-reward-cta-btn"]` debe contener el nombre y los sellos exactamente vinculados a ese primer hito o al hito alcanzado, garantizando que el usuario entienda qué está canjeando y por qué.
 - **Etiquetas:** `#driverjs #roadmap #bugfix-spec #onboarding #sync #alta`
 - **Tópico / Componente Afectado:** `src/components/tour/tourSteps.ts`, `src/components/tour/DemoTourProvider.tsx`, `src/app/local/[id]/page.tsx`, `src/components/local/LocalFooterSummary.tsx`, `src/components/roadmap/RoadmapCanvas.tsx`.
+
+---
+
+### [NOTA-027] Manual de Marca Vookly (`FIDELIZAR-34`): Etapa DECIDIR Cerrada y Marco de la Etapa EXPRESAR Armado
+- **Fecha:** 2026-12-01 04:00
+- **Categoría:** Branding / Documentación / Plane / Estrategia de Marca
+- **Diagnóstico / Contexto:** El Manual de Marca (work item `FIDELIZAR-34`) se trabaja en dos ejes ortogonales que antes se confundían bajo la palabra "fase": **Eje A - secuencia de trabajo** (4 etapas: DECIDIR → EXPRESAR → DOCUMENTAR → SISTEMATIZAR) y **Eje B - contenido del manual** (7 secciones: Brand Overview, Logo System, Color System, Typography, Imagery, Voice & Tone, Application Examples). El cruce clave: la Etapa 1 (DECIDIR) **no es un capítulo del manual**, alimenta las secciones 1 y 6. Por eso sus respuestas no son subtareas.
+
+- **Cierre de la Etapa 1 (DECIDIR):** Las 4 preguntas se respondieron mediante **grill-me en dos rondas** (13 decisiones registradas en `GRILL-ME.md`). El usuario tomó **4 decisiones que se apartan de las recomendaciones de la investigación** y confirmó explícitamente que son **apuestas conscientes, no errores**:
+  1. **¿A quién le hablamos?** Al **comerciante** de barrio independiente (1 a 3 locales, sin área de marketing ni sistemas). 4 nichos relevados en Fase 0: cafeterías, heladerías, panaderías y barberías, en Córdoba, Formosa y Buenos Aires. El **consumidor final queda FUERA del manual** en esta etapa.
+     - *Advertencia de alcance:* el único consumidor final investigado es el de **Cafeterías-Córdoba** (Buyer Persona). Los otros 3 nichos relevaron al comerciante, no a su cliente. **No existe perfil de consumidor común a los 4 nichos**; si algún día se escribe lenguaje para el consumidor, será **por nicho**.
+  2. **¿En qué categoría estamos?** *"Un software de fidelización para comercios"*. **Desvío consciente** de la recomendación. Consecuencia asumida: el comerciante **compara opciones** y el precio entra en la comparación. El manual deberá dar razones de elección que no sean precio.
+  3. **¿Qué nos hace distintos?** *"Los sellos no se reinician y el premio lo elige el comercio"* (roadmap infinito). Es el único diferencial que un competidor **no copia sin cambiar su modelo de sellos**. La **razón de elección** frente a otro software es *"el cliente nunca pierde lo que acumuló"*: **es el mismo mensaje central**, uno desde el mecanismo y otro desde el beneficio.
+  4. **¿Cómo queremos sonar?** Arquetipo *"El Compañero de barrio"* (**desvío consciente**), tono *"aspiracional"* (**desvío consciente**) que **MANDA sobre la sobriedad**. Calidez **en el contenido, no en la forma de escribir** (el lenguaje coloquial no se usa como recurso). Voseo rioplatense. Vocabulario del comerciante. Una sola voz, con ejemplos por superficie.
+     - **Límites duros:** (1) nunca prometer números ni plazos concretos; (2) nunca usar urgencia falsa ni atacar competidores por nombre.
+     - **Claims prohibidos (3 bloques):** lo que el MVP descartó (campañas WhatsApp, base de contactos, CRM), promesas técnicas que no existen (IA, predicción, automatización total), y jerga de consultoría (ROI, sinergia, escalabilidad).
+
+- **⚠️ CONSECUENCIA CRÍTICA PARA EL CÓDIGO:** El tono *"aspiracional manda sobre la sobriedad"* **reemplaza formalmente** la instrucción previa dada para el tour de Driver.js (*"comunicación B2B madura, sobria"*). **El tour ya implementado está escrito en el tono viejo y requerirá revisión** cuando se aplique el manual.
+
+- **Marco de la Etapa 2 (EXPRESAR) — armado, sin respuestas:** Se reemplazó una versión mínima previa que tenía 2 defectos: (a) empezaba por Color, cuando el Color no se puede elegir antes que el Concepto; (b) **no tenía la página de Don'ts del logo**, que el propio plan de trabajo llama *"la sección más importante del manual"*. Quedaron **5 decisiones ordenadas con 41 casilleros**:
+  1. **Concepto de marca** (1) — el puente entre la estrategia y lo visual. **Desbloquea todas las demás.**
+  2. **Logotipo** (12) — construcción, 6 variantes, reglas de uso, y **10 Don'ts ya redactados con su porqué** (incluido el más útil en la práctica: *"si tenés que achicar el logo para que se lea, el fondo está mal"*).
+  3. **Color** (10) — paleta de marca, 3 funcionales, 3 pares de contraste WCAG. **Límite duro: máximo 2-3 colores de marca más neutros.**
+  4. **Tipografía** (14) — 2 familias máximo con **licencia verificada antes de adoptar**, escala de 5 niveles, composición.
+  5. **Estilo de imagen** (4, **opcional**) — si no hay presupuesto de producción fotográfica, queda como reglas de descarte sin banco propio.
+
+- **Restricciones heredadas de la Etapa 1 que limitan el concepto de marca:** no infantil ni caricaturesco (el comerciante maneja datos y paga suscripción); no frío ni corporativo-genérico (arquetipo cálido); **no depender de un nicho** (4 nichos, 3 provincias); **no ser cliché del rubro** (corazones, estrellas y tarjetas de cartón "son de todos").
+
+- **⚡ Tensión central de la Etapa 2:** *"El Compañero de barrio"* empuja naturalmente hacia lo cálido-informal (corazones, estrellas, tipografía redondeada), pero el tono aspiracional manda y el comerciante maneja datos de clientes y paga una suscripción. **La restricción "no ser cliché del rubro" es la más filosa del marco.**
+
+- **Arquitectura de dos lugares (texto vs. binarios):** Drive (`Branding/`) guarda archivos fuente, SVG, PNG y fuentes licenciadas. Git (`docs/`) guarda valores (HEX, medidas), texto y punteros a Drive. Un archivo puente: `docs/manual_marca_decisiones.md`.
+
+- **Etiquetas:** `#branding #manual-marca #fidelizar-34 #plane #estrategia #fundamentos #alta`
+- **Tópico / Componente Afectado:** `docs/manual_marca_decisiones.md`, `docs/manual_marca_plan_trabajo.md`, `GRILL-ME.md`, `docs/minuta_reunion_general_viernes_27_11.md`, Plane `FIDELIZAR-34`, y (por la revisión de tono pendiente) `src/components/tour/tourSteps.ts` y `src/data/landingContent.ts`.
 
 ---
 - **Fecha:** 2026-11-01 05:00
